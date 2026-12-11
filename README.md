@@ -2,7 +2,11 @@
   <h1>Natasha Clemencon-Charles</h1>
   <p><strong>Environmental Data Science Masters Student at UCSB's BREN School</strong></p>
 </div>
+**Education** 
+- Masters in Political Science from San Diego State University
+- Bachelors of Arts in Political Science & Environmental Studies from University of California, Santa Cruz
 
+**Personal Website:** https://natashaclemencon.github.io/
 <!--
 **natashaclemencon/natashaclemencon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
