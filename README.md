@@ -2,7 +2,7 @@
   <h1>Natasha Clemencon-Charles</h1>
   <p><strong>Environmental Data Science Masters Student at UCSB's BREN School</strong></p>
 </div>
-<h3 align="center">Education</h3>
+### Education
 
 - **M.A. in Political Science** — San Diego State University
 - **B.A. in Political Science & Environmental Studies** — University of California, Santa Cruz
