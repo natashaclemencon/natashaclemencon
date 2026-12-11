@@ -8,7 +8,7 @@
 - **M.A. in Political Science** — San Diego State University
 - **B.A. in Political Science & Environmental Studies** — University of California, Santa Cruz
 
-**Personal Website:** https://natashaclemencon.github.io/
+### Personal Website: https://natashaclemencon.github.io/
 <!--
 **natashaclemencon/natashaclemencon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
