@@ -1,4 +1,7 @@
-## Hi there 👋
+<div align="center">
+  <h1>Natasha Clemencon-Charles</h1>
+  <p><strong>Environmental Data Science Masters Student at UCSB's BREN School</strong></p>
+</div>
 
 <!--
 **natashaclemencon/natashaclemencon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
